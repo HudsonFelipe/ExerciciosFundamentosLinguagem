@@ -1,6 +1,6 @@
 # Lista de Exercícios - CI&T - Backend com Java & AWS (DIO)
 
-Este repositório contém a resolução de uma lista de exercícios práticos desenvolvidos durante o bootcamp **CI&T - Backend com Java & AWS** da **DIO (Digital Innovation One)**.
+Este repositório contém a resolução de uma lista de exercícios práticos desenvolvidos durante o bootcamp **CI&T - Backend com Java & AWS** da **DIO**.
 
 O objetivo é praticar conceitos básicos de sintaxe, entrada e saída de dados, operadores matemáticos e variáveis em Java.
 
